@@ -4,7 +4,7 @@ maintainer: MITRE SAF
 copyright: MITRE SAF
 copyright_email: saf@groups.mitre.org
 license: Apache-2.0
-summary: "An InSpec Profile to validate the Microsoft SQL Server 2017 CIS Benchmark"
+summary: "InSpec profile with tests mapped to the CIS Microsoft SQL Server 2017 Benchmark v1.2.0"
 version: 1.2.0
 inspec_version: ">= 4.0"
 
